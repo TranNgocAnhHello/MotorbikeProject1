@@ -1,0 +1,44 @@
+-- Role
+INSERT INTO Role VALUES
+(1,'Admin'),
+(2,'Customer');
+
+-- Account
+INSERT INTO Account VALUES
+(1,'vutrinhngocanh','helloitme',1),
+(2,'ngocanh','123',2),
+(3,'ngocha','1234',2);
+
+-- Customer
+INSERT INTO Customer VALUES
+(1,'Tran Ngoc Anh','tranngocanh@gmail.com','0943856348','Dien Bien',2),
+(2,'Tran Van B','b@gmail.com','0943837547','Cao Bang',3);
+
+-- Motorbike
+INSERT INTO Motorbike (MotorbikeID, Type, Brand, Description, ModelYear, PricePerDay, Image) VALUES
+(1, 'Electric', 'VinFast', 'VinFast Feliz S', 2023, 150000.00, 'image/vinfast.jpg'),
+(2, 'Petrol', 'Honda', 'Honda AirBlade 125', 2023, 200000.00, 'image/hondaAirblade.jpg'),
+(3, 'Petrol', 'Yamaha', 'Yamaha Sirius FI Standard', 2021, 120000.00, 'image/yamahaSirius.jpg'),
+(4, 'Electric', 'VinFast', 'VinFast Evo200 Neo', 2024, 180000.00, 'image/evoNeo.jpg'),
+(5, 'Electric', 'VinFast', 'VinFast Klara S 2024', 2024, 220000.00, 'image/klara.jpg'),
+(6, 'Petrol', 'Honda', 'Honda AirBlade Red', 2024, 210000.00, 'image/abRed.jpg'),
+(7, 'Petrol', 'Honda', 'Honda AirBlade Blue', 2024, 210000.00, 'image/abBlue.jpg'),
+(8, 'Petrol', 'Honda', 'Honda AirBlade Black', 2025, 230000.00, 'image/abBlack.jpg'),
+(9, 'Petrol', 'Yamaha', 'Yamaha Sirius RC Grey', 2024, 140000.00, 'image/siriusGrey.jpg'),
+(10, 'Petrol', 'Yamaha', 'Yamaha Sirius RC Red', 2024, 140000.00, 'image/siriusRed.jpg'),
+(11, 'Petrol', 'Yamaha', 'Yamaha Sirius RC Black', 2025, 165000.00, 'image/siriusBlack.jpg'),
+(12, 'Petrol', 'Yamaha', 'Yamaha Sirius Blue', 2023, 135000.00, 'image/siriusBlue.jpg');
+
+
+
+-- Rental
+INSERT INTO Rental VALUES
+(1,1,'2025-11-04 16:56','2025-11-06 16:56','APPROVED'),
+(2,2,'2025-11-07 17:24','2025-11-10 17:24','PENDING');
+
+-- RentalDetail
+INSERT INTO RentalDetail (RentalID, MotorbikeID, TotalDay, PricePerDay, TotalAmount) VALUES
+(1, 1, 2, 150000.00, 300000.00),
+(1, 2, 2, 200000.00, 400000.00),
+(2, 5, 3, 220000.00, 660000.00),
+(2, 6, 3, 210000.00, 630000.00);
